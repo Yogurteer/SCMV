@@ -1,0 +1,20 @@
+{
+  "private_records": 20000,
+  "main_identities": 1000,
+  "query_images": 2000,
+  "reference_images": 2000,
+  "shadow_identities": 100,
+  "calibration_identities": 250,
+  "failed_detections": 10,
+  "identity_field": "numeric dataset identity only",
+  "source_shards_sha256": [
+    "9f349da30bb755c3af41929270d6c5560121dd09121616980f05cb4e7b00b988",
+    "5e6f2800d1ba6653072340daea433a9eb09b1c25d6a60d16158396e45f9f67ee",
+    "57728860cfa53a153f90d5ef9e0af96d946209c3add1e484ace6560922d92551",
+    "c676ff8b9290037f8228a58e69276bd5886cf5d5ca22926cdc7d39fdbbc3fac4",
+    "94fdfb5f8f95011680eac2c454a18035411678a9e143ef476160e68771cf32bb",
+    "0d83c60365c00cf466f2f55a8d36092c7982526218bf6884dd9334f41f96100c",
+    "0c80fe536cb1d4239c2f7ada134da9858968c66023bc6a2976a8bc05b04fcf36"
+  ],
+  "seconds": 958.2466897964478
+}

@@ -1,0 +1,10 @@
+{
+  "images": 10000,
+  "vectors": [
+    10000,
+    512
+  ],
+  "identities": 4715,
+  "numeric_aliases_only": true,
+  "origin": "LFW original archive, previously mislabeled as funneled"
+}

@@ -1,0 +1,9 @@
+{
+  "description": "Reproduces the 2026-11-10 MNIST instance (lab40:/home/zzp/code/cx_scmv_prf_mnist_min_20261110). noise=0 (keyed seed only); t/B are the 2026-11-10 evaluation values (the first run used t=75, B=300 on the same EDB).",
+  "scheme": {
+    "N": 100000, "d": 784, "k": 10,
+    "g": 8, "a": 50, "t": 25, "B": 500,
+    "Delta": 8192, "b": 41, "e": 1,
+    "codebook": {"seed": "keyed", "noise": 0.0, "max_iter": 40}
+  }
+}

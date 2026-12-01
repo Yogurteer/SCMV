@@ -1,0 +1,6 @@
+{
+  "public": 10000,
+  "private_checked": 59969,
+  "exact_byte_duplicates": 0,
+  "scope": "raw byte equality; does not establish identity disjointness"
+}

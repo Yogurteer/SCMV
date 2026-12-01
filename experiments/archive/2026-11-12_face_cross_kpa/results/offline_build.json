@@ -1,0 +1,72 @@
+{
+  "timings": {
+    "sample_random_codes_s": 0.03280515596270561,
+    "verify_full_DC_transpose_s": 0.033104006201028824,
+    "codebook_train_s": 5.24561483040452,
+    "codebook_reconstruct_verify_s": 5.296857502311468,
+    "assign_100k_db_s": 0.4077356569468975,
+    "encrypted_index_build_s": 0.39680439606308937,
+    "matrix_encode_s": 1.2870654687285423,
+    "precompute_20_pairs_s": 0.15388409420847893
+  },
+  "total_seconds": 13.007715333253145,
+  "W_rank": 513,
+  "C_rank": 513,
+  "code_sampling_attempts": 1,
+  "DC_transpose_shape": [
+    513,
+    513
+  ],
+  "DC_transpose_nonzeros": 0,
+  "codebook_reconstruction_bitwise_equal": true,
+  "kmeans_iterations": [
+    40,
+    40,
+    40,
+    40,
+    40,
+    40,
+    40,
+    40,
+    40,
+    40,
+    40,
+    40,
+    40,
+    40,
+    40,
+    40
+  ],
+  "D_systematic": true,
+  "C_sampling": "uniform full-rank random C conditional on full-rank tail; uniform systematic orthogonal D",
+  "excluded_rank_event_upper_log2": -920.9971849642387,
+  "max_abs_data_score_bound": 67338436,
+  "max_abs_center_score_bound": 202015308,
+  "centered_limit": 1073741823,
+  "private_codebook_sha256": "b46445c779e07eddd4d635cd205a0fc99000faa289e44740c11af0620bfbf4ee",
+  "manifest": {
+    "e": 1,
+    "scheme": "SCMV-PRF v1.1 one-round",
+    "shape": [
+      20800,
+      1120
+    ],
+    "center_rows": 800,
+    "table_count": 20000,
+    "buf_bytes": 640000,
+    "files": {
+      "Phat.npy": {
+        "bytes": 93184128,
+        "sha256": "b75359cc79fcc71c07597e4fb815732743e5031a1244f9006344ed536ea8fe86"
+      },
+      "Tab.npz": {
+        "bytes": 960532,
+        "sha256": "02f3d79f63b80cd41e1a2b86e4e0921368aa1d4bde312d80f10da7266d8882db"
+      },
+      "buf.bin": {
+        "bytes": 640000,
+        "sha256": "0ef0a8718a86981331a1af66163a8cb08bf003ade77667fe10bef4b206e16904"
+      }
+    }
+  }
+}

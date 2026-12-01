@@ -1,0 +1,11 @@
+{
+  "queries": 1000,
+  "mean_candidate_recall_at_10_against_quantized_exhaustive": 0.896,
+  "candidate_recall_at_10_median": 1.0,
+  "fraction_queries_with_all_10_candidates": 0.604,
+  "same_parameter_plaintext_candidate_matches": 1000,
+  "same_parameter_plaintext_queries": 1000,
+  "precision": "all integer dot products exactly represented in float64 for these bounds",
+  "elapsed_s": 2.802751302719116,
+  "note": "exhaustive top-10 is ground truth for recall only; comparison ANN uses same codebook/probes/votes/B"
+}

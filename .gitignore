@@ -1,0 +1,22 @@
+# build / env
+.venv/
+__pycache__/
+*.egg-info/
+*.so
+*.o
+.pytest_cache/
+
+# data, instances and experiment outputs never go into git
+data/
+runs/
+*.npy
+*.npz
+*.bin
+*.key
+*.parquet
+*.part
+*.onnx
+*.safetensors
+*.pt
+*.pth
+

@@ -1,0 +1,9 @@
+{
+  "description": "Reproduces the 2026-11-12 face cross-dataset KPA instance (lab20:/home/zzp/code/cx_scmv_face_cross_kpa_gpu3h_20261112/formal2): public LFW-10K ArcFace codebook corpus, private CelebA 20K, one-round variant, noise=0.",
+  "scheme": {
+    "N": 20000, "d": 512, "k": 10,
+    "g": 8, "a": 50, "t": 25, "B": 500,
+    "Delta": 8192, "b": 56, "s": 20, "e": 1,
+    "codebook": {"seed": "keyed", "noise": 0.0, "max_iter": 40}
+  }
+}

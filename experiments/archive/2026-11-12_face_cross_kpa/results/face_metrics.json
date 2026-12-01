@@ -1,0 +1,88 @@
+{
+  "f": {
+    "threshold": 0.20662233233451843,
+    "calibration_impostor_pairs_valid": 124500,
+    "fmr_empirical": 0.0009879518072289156,
+    "calibration_genuine_valid": 500,
+    "tmr": 0.962,
+    "calibration_identities_valid": 250,
+    "arms": {
+      "no_leak": {
+        "success": 1,
+        "n": 500,
+        "sar_all": 0.002,
+        "one_sided_95_exact_binomial_upper": 0.00945228220807518,
+        "valid_generated": 500,
+        "valid_reference": 500,
+        "mean_similarity_valid": 0.004528389777988195
+      },
+      "e3": {
+        "success": 28,
+        "n": 500,
+        "sar_all": 0.056,
+        "one_sided_95_exact_binomial_upper": 0.07597505195420044,
+        "valid_generated": 500,
+        "valid_reference": 500,
+        "mean_similarity_valid": 0.055986881256103516
+      },
+      "oracle": {
+        "success": 485,
+        "n": 500,
+        "sar_all": 0.97,
+        "one_sided_95_exact_binomial_upper": 0.9814184352826852,
+        "valid_generated": 500,
+        "valid_reference": 500,
+        "mean_similarity_valid": 0.5521119832992554
+      }
+    },
+    "attack_minus_no_leak": 0.054,
+    "paired_bootstrap_95_interval": [
+      0.034,
+      0.074
+    ],
+    "bootstrap_note": "5000 target-identity resamples; conditional on this fixed instance"
+  },
+  "g": {
+    "threshold": 0.21198713779449463,
+    "calibration_impostor_pairs_valid": 124500,
+    "fmr_empirical": 0.0009879518072289156,
+    "calibration_genuine_valid": 500,
+    "tmr": 0.962,
+    "calibration_identities_valid": 250,
+    "arms": {
+      "no_leak": {
+        "success": 2,
+        "n": 500,
+        "sar_all": 0.004,
+        "one_sided_95_exact_binomial_upper": 0.012537605409672668,
+        "valid_generated": 500,
+        "valid_reference": 500,
+        "mean_similarity_valid": 0.004421242978423834
+      },
+      "e3": {
+        "success": 27,
+        "n": 500,
+        "sar_all": 0.054,
+        "one_sided_95_exact_binomial_upper": 0.07370161931630405,
+        "valid_generated": 500,
+        "valid_reference": 500,
+        "mean_similarity_valid": 0.055603258311748505
+      },
+      "oracle": {
+        "success": 485,
+        "n": 500,
+        "sar_all": 0.97,
+        "one_sided_95_exact_binomial_upper": 0.9814184352826852,
+        "valid_generated": 500,
+        "valid_reference": 500,
+        "mean_similarity_valid": 0.546780526638031
+      }
+    },
+    "attack_minus_no_leak": 0.05,
+    "paired_bootstrap_95_interval": [
+      0.03,
+      0.07
+    ],
+    "bootstrap_note": "5000 target-identity resamples; conditional on this fixed instance"
+  }
+}

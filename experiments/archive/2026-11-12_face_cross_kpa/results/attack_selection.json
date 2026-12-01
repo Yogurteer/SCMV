@@ -1,0 +1,19 @@
+{
+  "T": 200,
+  "formal_status": "prior exploratory runs precede this freeze; new key and fresh target/anchor sample will be evaluated after freeze",
+  "method": "e4",
+  "rho": 0.01,
+  "selection_data": "independent shadow identities only",
+  "shadow_identities": 100,
+  "shadow_identity_mean_cosine": {
+    "e3w": 0.08998027129601692,
+    "e4": 0.09198608607117975,
+    "e5": 0.06604635177993236
+  },
+  "shadow_targets": 100,
+  "tie_break": [
+    "e3w",
+    "e4",
+    "e5"
+  ]
+}
